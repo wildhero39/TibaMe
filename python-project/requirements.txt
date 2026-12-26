@@ -1,0 +1,7 @@
+# numpy
+# pandas
+# requests
+# sqlalchemy
+# pymysql
+# schedule
+pygame==2.6.1
